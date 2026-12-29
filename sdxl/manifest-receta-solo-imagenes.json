@@ -1,0 +1,27 @@
+{
+  "models": {
+    "before_start": [
+      {
+        "url": "https://huggingface.co/MIUProject/VNCCS_v3.0/resolve/main/models/checkpoints/Illustrious/waiIllustriousSDXL_v170.safetensors",
+        "local_path": "/opt/ComfyUI/models/checkpoints/waiIllustriousSDXL_v170.safetensors"
+      },
+      {
+        "url": "https://huggingface.co/HundredKicks/illu-loras/resolve/main/748cmSDXL.safetensors",
+        "local_path": "/opt/ComfyUI/models/loras/748cmSDXL.safetensors"
+      },
+      {
+        "url": "https://huggingface.co/gdysauhueoa2/obsessionIllustrious/resolve/main/lazypos.safetensors",
+        "local_path": "/opt/ComfyUI/models/embeddings/lazypos.safetensors"
+      },
+      {
+        "url": "https://huggingface.co/highscoregames12018/lora-collection/resolve/main/AI%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88%E3%81%8A%E3%81%98%E3%81%95%E3%82%93_V3-Exp-Compact.safetensors",
+        "local_path": "/opt/ComfyUI/models/loras/ai_illust_ojisan_v3exp.safetensors"
+      },
+      {
+        "url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth",
+        "local_path": "/opt/ComfyUI/models/upscale_models/RealESRGAN_x4plus_anime_6B.pth"
+      }
+    ],
+    "after_start": []
+  }
+}
