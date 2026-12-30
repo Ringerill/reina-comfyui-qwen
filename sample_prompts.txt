@@ -1,0 +1,3 @@
+reina-fujimura, 1girl, solo, maid dress, maid headdress, full body, standing, white background --n lowres, bad hands, extra fingers, deformed face --w 768 --h 1344 --s 25 --l 4 --d 260730
+reina-fujimura, 1girl, solo, black armor, mini skirt, full body, standing, white background --n lowres, bad hands, extra fingers, deformed face --w 768 --h 1344 --s 25 --l 4 --d 260731
+reina-fujimura, 1girl, solo, casual clothes, sweater, portrait, looking at viewer --n lowres, bad hands, extra fingers, deformed face --w 1024 --h 1024 --s 25 --l 4 --d 260732

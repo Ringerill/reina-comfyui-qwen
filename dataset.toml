@@ -1,0 +1,18 @@
+[general]
+shuffle_caption = false
+caption_extension = ".txt"
+keep_tokens = 1
+
+[[datasets]]
+resolution = [1024, 1024]
+batch_size = 2
+enable_bucket = true
+bucket_no_upscale = true
+min_bucket_reso = 512
+max_bucket_reso = 1536
+bucket_reso_steps = 64
+
+  [[datasets.subsets]]
+  image_dir = "/data/reina-fujimura"
+  num_repeats = 10
+  caption_extension = ".txt"

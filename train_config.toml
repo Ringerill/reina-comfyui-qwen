@@ -1,0 +1,53 @@
+# LoRA personaje Reina Fujimura - Illustrious SDXL (kohya sd-scripts sdxl_train_network.py)
+# NO encender Salad hasta visto bueno. Base = mismo checkpoint usado en generacion.
+pretrained_model_name_or_path = "/models/waiIllustriousSDXL_v170.safetensors"
+dataset_config = "/config/dataset.toml"
+output_dir = "/output"
+output_name = "reina-fujimura-illustrious"
+save_model_as = "safetensors"
+save_precision = "fp16"
+save_every_n_epochs = 2
+save_last_n_epochs = 10
+
+network_module = "networks.lora"
+network_dim = 32
+network_alpha = 16
+network_train_unet_only = false
+# network_args = ["conv_dim=16", "conv_alpha=8"]  # opcional v2 si falta detalle pelo/cara
+
+max_train_epochs = 10
+# 50 imagenes x10 repeats = 500 pasos/epoch a batch 1; batch 2 => 250 optimizer steps/epoch, 2500 total
+train_batch_size = 2
+gradient_accumulation_steps = 1
+learning_rate = 1e-4
+unet_lr = 1e-4
+text_encoder_lr = 5e-5
+lr_scheduler = "cosine_with_restarts"
+lr_scheduler_num_cycles = 3
+lr_warmup_steps = 100
+optimizer_type = "adamw8bit"
+max_grad_norm = 1.0
+min_snr_gamma = 5
+noise_offset = 0.0357
+caption_dropout_rate = 0.05
+shuffle_caption = false
+keep_tokens = 1
+seed = 260730
+mixed_precision = "bf16"
+cache_latents = true
+cache_latents_to_disk = true
+# TE se entrena (network_train_unet_only=false) y hay caption_dropout:
+# cachear salidas del TE lo impediria / kohya lo rechazaria. No activar.
+cache_text_encoder_outputs = false
+cache_text_encoder_outputs_to_disk = false
+gradient_checkpointing = true
+xformers = true
+sdpa = false
+lowram = false
+bucket_no_upscale = true
+persistent_data_loader_workers = true
+max_data_loader_n_workers = 2
+logging_dir = "/output/logs"
+log_with = "tensorboard"
+sample_every_n_epochs = 2
+sample_sampler = "euler_a"
